@@ -1,4 +1,4 @@
-'''
+...
 === FIFO Page Replacement (Frames: 3) ===
 Page 7 -> FAULT| Frames (oldest to newest): [7]
 Page 0 -> FAULT| Frames (oldest to newest): [7, 0]
