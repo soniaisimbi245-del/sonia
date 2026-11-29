@@ -1,4 +1,4 @@
-...
+```
 === FIFO Page Replacement (Frames: 3) ===
 Page 7 -> FAULT| Frames (oldest to newest): [7]
 Page 0 -> FAULT| Frames (oldest to newest): [7, 0]
@@ -15,4 +15,4 @@ Page 3 -> HIT  | Frames (oldest to newest): [2, 3, 0]
 Page 2 -> HIT  | Frames (oldest to newest): [2, 3, 0]
 Total Page Faults: 10
 Total Page Hits:   3
-'''
+```
